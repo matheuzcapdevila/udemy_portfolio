@@ -1,0 +1,744 @@
+{
+  "coletado_em": "2026-12-25",
+  "ordenacao": "ultimo acesso, do mais recente ao mais antigo",
+  "total": 20,
+  "cursos": [
+    {
+      "ordem": 1,
+      "id": 6930061,
+      "titulo": "Formação Claude Code 2027: Domine o Ecossistema Claude",
+      "descricao": "Formação prática em Claude Code, Skills, MCP, SubAgents e SDD, com projetos e automações de IA.",
+      "instrutores": [
+        "Rodrigo Macedo",
+        "Paulo Andrade"
+      ],
+      "nota": 4.53,
+      "avaliacoes": 2735,
+      "alunos": 19890,
+      "progresso_percentual": 9,
+      "situacao": "em_andamento",
+      "horas_video": 41,
+      "perguntas": null,
+      "aulas": 319,
+      "nivel": "Todos os níveis",
+      "idioma": "Português",
+      "tema": "Data Science",
+      "data_inscricao": "2026-05-09",
+      "ultimo_acesso": "2026-12-25",
+      "atualizado_em": "2026-12-24",
+      "o_que_aprende": [
+        "Usar Claude Code, Cowork, Artefatos, Conectores e Skills",
+        "Instalar e operar o Claude Code do básico ao avançado",
+        "Criar um app do zero a partir de um PRD, com PWA offline",
+        "Automatizar com Hooks, SubAgents, Agent Teams e /loop",
+        "Criar Skills próprias"
+      ],
+      "requisitos": [
+        "Plano mensal do Claude Code (o curso cita R$ 120)",
+        "Interesse em IA e automação",
+        "Familiaridade com um editor como o VS Code"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/formacao-desenvolvedor-ia-com-agentes-claude-code-e-codex/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/6930061_89a4_5.jpg",
+      "capa": "capas/01-formacao-claude-code.jpg"
+    },
+    {
+      "ordem": 2,
+      "id": 2140034,
+      "titulo": "Seja Full-Stack com .NET Web API e Angular + EF Core",
+      "descricao": "Construção de uma aplicação web completa com API REST em ASP.NET Core, Entity Framework Core, Identity e front-end em Angular.",
+      "instrutores": [
+        "Vinícius de Andrade"
+      ],
+      "nota": 4.77,
+      "avaliacoes": 3389,
+      "alunos": 14412,
+      "progresso_percentual": 12,
+      "situacao": "em_andamento",
+      "horas_video": 36.5,
+      "perguntas": null,
+      "aulas": 313,
+      "nivel": "Intermediário",
+      "idioma": "Português",
+      "tema": "Desenvolvimento Web",
+      "data_inscricao": "2025-06-19",
+      "ultimo_acesso": "2026-06-09",
+      "atualizado_em": "2024-09-12",
+      "o_que_aprende": [
+        "Fundamentos de ASP.NET Core e Angular",
+        "Implementar uma API RESTful",
+        "Trabalhar com Entity Framework Core",
+        "Organizar a Web API em várias camadas"
+      ],
+      "requisitos": [
+        "Noções de C#",
+        "Noções de HTML, CSS e JavaScript",
+        "Noções de banco de dados"
+      ],
+      "observacao": "A ementa cita .NET 5 e Angular 11 e 12, versões antigas. Confira as diferenças ao usar versões atuais.",
+      "url": "https://www.udemy.com/course/angular-dotnetcore-efcore/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/2140034_bbce_3.jpg",
+      "capa": "capas/02-full-stack-dotnet-angular.jpg"
+    },
+    {
+      "ordem": 3,
+      "id": 6566789,
+      "titulo": "AI Engineer Agentic Track: The Complete Agent & MCP Course",
+      "descricao": "Programa de 6 semanas para projetar e publicar agentes de IA, com 8 projetos em OpenAI Agents SDK, CrewAI, LangGraph, AutoGen e MCP.",
+      "instrutores": [
+        "Ed Donner",
+        "Ligency"
+      ],
+      "nota": 4.66,
+      "avaliacoes": 54163,
+      "alunos": 446243,
+      "progresso_percentual": 0,
+      "situacao": "nao_iniciado",
+      "horas_video": 21,
+      "perguntas": null,
+      "aulas": 132,
+      "nivel": "Intermediário",
+      "idioma": "Inglês",
+      "tema": "Data Science",
+      "data_inscricao": "2026-05-09",
+      "ultimo_acesso": "2026-05-09",
+      "atualizado_em": "2026-09-24",
+      "o_que_aprende": [
+        "Agente que representa você para recrutadores",
+        "Agente de vendas que redige e envia e-mails",
+        "Equipe de agentes para pesquisa aprofundada",
+        "Time de engenharia com 4 agentes em CrewAI e Docker",
+        "Assistente que opera o navegador com LangGraph"
+      ],
+      "requisitos": [
+        "Python e experiência com LLMs ajudam, mas há laboratórios de base",
+        "Gasto opcional com APIs, em geral abaixo de US$ 5"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/the-complete-agentic-ai-engineering-course/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/6566789_2e8a_10.jpg",
+      "capa": "capas/03-ai-engineer-agentic-track.jpg"
+    },
+    {
+      "ordem": 4,
+      "id": 2371246,
+      "titulo": "Formação Engenharia de Dados: Domine Big Data - 2026",
+      "descricao": "Formação ampla em engenharia de dados usando ferramentas na nuvem, para quem quer entrar ou se especializar na área.",
+      "instrutores": [
+        "Fernando Amaral"
+      ],
+      "nota": 4.84,
+      "avaliacoes": 4601,
+      "alunos": 25276,
+      "progresso_percentual": 10,
+      "situacao": "em_andamento",
+      "horas_video": 42,
+      "perguntas": null,
+      "aulas": 351,
+      "nivel": "Todos os níveis",
+      "idioma": "Português",
+      "tema": "Mais opções em TI e software",
+      "data_inscricao": "2025-03-07",
+      "ultimo_acesso": "2025-08-05",
+      "atualizado_em": "2026-11-21",
+      "o_que_aprende": [
+        "Engenharia de dados com Python",
+        "Aplicações em streaming",
+        "ETL e crawlers de dados",
+        "Ecossistema Hadoop",
+        "Bancos NoSQL"
+      ],
+      "requisitos": [
+        "Computador com internet",
+        "Informática e lógica de programação"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/engenheiro-de-dados/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/2371246_90eb_18.jpg",
+      "capa": "capas/04-formacao-engenharia-de-dados.jpg"
+    },
+    {
+      "ordem": 5,
+      "id": 2196488,
+      "titulo": "Ultimate AWS Certified Solutions Architect Associate 2027",
+      "descricao": "Preparatório para a certificação AWS Solutions Architect Associate (SAA-C03), com simulado completo incluído.",
+      "instrutores": [
+        "Stephane Maarek"
+      ],
+      "nota": 4.7,
+      "avaliacoes": 303293,
+      "alunos": 1377372,
+      "progresso_percentual": 10,
+      "situacao": "em_andamento",
+      "horas_video": 27.5,
+      "perguntas": null,
+      "aulas": 399,
+      "nivel": "Todos os níveis",
+      "idioma": "Inglês",
+      "tema": "Certificações de TI",
+      "data_inscricao": "2022-10-31",
+      "ultimo_acesso": "2023-06-16",
+      "atualizado_em": "2026-12-24",
+      "o_que_aprende": [
+        "Conteúdo do exame SAA-C03",
+        "Arquitetura de soluções reais na AWS",
+        "EC2, ELB, ASG, RDS, ElastiCache e S3",
+        "Serverless: Lambda, DynamoDB, Cognito e API Gateway",
+        "Mais de 800 slides em PDF"
+      ],
+      "requisitos": [
+        "Noções básicas de TI",
+        "Não exige experiência com AWS"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/2196488_8fc7_10.jpg",
+      "capa": "capas/05-aws-solutions-architect-associate.jpg"
+    },
+    {
+      "ordem": 6,
+      "id": 1465244,
+      "titulo": "Curso Web Moderno Completo com JavaScript + Projetos",
+      "descricao": "Desenvolvimento web do básico ao profissional, com JavaScript, React, Next, Vue, Node, HTML, CSS e vários projetos.",
+      "instrutores": [
+        "Leonardo Moura Leitao",
+        "Cod3r Cursos Online"
+      ],
+      "nota": 4.73,
+      "avaliacoes": 54856,
+      "alunos": 154100,
+      "progresso_percentual": 8,
+      "situacao": "em_andamento",
+      "horas_video": 89,
+      "perguntas": null,
+      "aulas": 640,
+      "nivel": "Todos os níveis",
+      "idioma": "Português",
+      "tema": "Desenvolvimento Web",
+      "data_inscricao": "2023-02-11",
+      "ultimo_acesso": "2023-06-16",
+      "atualizado_em": "2025-09-29",
+      "o_que_aprende": [
+        "Dominar JavaScript além da sintaxe",
+        "HTML 5 e CSS 3 com Grid e Flexbox",
+        "Criar aplicações reais para a web",
+        "Trabalhar com vários frameworks atuais"
+      ],
+      "requisitos": [
+        "Computador com internet",
+        "Não exige conhecimento prévio"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/curso-web/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/1465244_ed1a_3.jpg",
+      "capa": "capas/06-curso-web-moderno-javascript.jpg"
+    },
+    {
+      "ordem": 7,
+      "id": 3142170,
+      "titulo": "6 Practice Exams | AWS Certified Cloud Practitioner CLF-C02",
+      "descricao": "Seis simulados com 390 questões inéditas e explicadas para a certificação AWS Cloud Practitioner CLF-C02.",
+      "instrutores": [
+        "Stephane Maarek",
+        "Abhishek Singh"
+      ],
+      "nota": 4.49,
+      "avaliacoes": 39973,
+      "alunos": 355494,
+      "progresso_percentual": 83,
+      "situacao": "em_andamento",
+      "horas_video": null,
+      "perguntas": 390,
+      "aulas": null,
+      "nivel": "Iniciante",
+      "idioma": "Inglês",
+      "tema": "Certificações de TI",
+      "data_inscricao": "2021-10-22",
+      "ultimo_acesso": "2023-06-02",
+      "atualizado_em": "2026-11-02",
+      "o_que_aprende": [
+        "Treinar para o exame CLF-C02",
+        "Revisar conceitos pelas explicações detalhadas"
+      ],
+      "requisitos": [
+        "Recomendado: o curso Ultimate AWS Certified Cloud Practitioner, do mesmo autor"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/practice-exams-aws-certified-cloud-practitioner/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/3142170_19fd_4.jpg",
+      "capa": "capas/07-simulados-aws-cloud-practitioner.jpg"
+    },
+    {
+      "ordem": 8,
+      "id": 1995622,
+      "titulo": "Power BI Completo - Do Básico ao Avançado",
+      "descricao": "Power BI passo a passo, da instalação à criação de dashboards e relatórios dinâmicos.",
+      "instrutores": [
+        "João Paulo de Lira"
+      ],
+      "nota": 4.72,
+      "avaliacoes": 94218,
+      "alunos": 284361,
+      "progresso_percentual": 100,
+      "situacao": "concluido",
+      "horas_video": 10,
+      "perguntas": null,
+      "aulas": 83,
+      "nivel": "Todos os níveis",
+      "idioma": "Português",
+      "tema": "Microsoft",
+      "data_inscricao": "2021-07-02",
+      "ultimo_acesso": "2023-01-02",
+      "atualizado_em": "2023-07-05",
+      "o_que_aprende": [
+        "Criar dashboards e relatórios dinâmicos",
+        "Usar gráficos, indicadores e mapas",
+        "Montar relatórios com bom visual"
+      ],
+      "requisitos": [
+        "Um computador",
+        "Noções de Excel ajudam, mas não são obrigatórias"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/power-bi-completo-do-basico-ao-avancado/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/1995622_8cbf_3.jpg",
+      "capa": "capas/08-power-bi-completo.jpg"
+    },
+    {
+      "ordem": 9,
+      "id": 4755172,
+      "titulo": "DP 900 Azure Data Fundamentals 6 practice tests [2023]",
+      "descricao": "Simulados para a certificação Microsoft DP-900, com explicações detalhadas.",
+      "instrutores": [
+        "Sentlio Academy"
+      ],
+      "nota": 4.43,
+      "avaliacoes": 91,
+      "alunos": 331,
+      "progresso_percentual": 17,
+      "situacao": "em_andamento",
+      "horas_video": null,
+      "perguntas": 270,
+      "aulas": null,
+      "nivel": "Iniciante",
+      "idioma": "Inglês",
+      "tema": "Certificações de TI",
+      "data_inscricao": "2022-10-31",
+      "ultimo_acesso": "2022-11-01",
+      "atualizado_em": null,
+      "o_que_aprende": [
+        "Praticar com questões simuladas",
+        "Identificar os temas mais importantes",
+        "Administrar o tempo de prova"
+      ],
+      "requisitos": [
+        "Conhecimento de Azure",
+        "Conceitos de DevOps"
+      ],
+      "observacao": "O título indica edição de 2023 e a Udemy não informa a data de atualização.",
+      "url": "https://www.udemy.com/course/draft/4755172/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/4755172_31f1.jpg",
+      "capa": "capas/09-simulados-azure-dp-900.jpg"
+    },
+    {
+      "ordem": 10,
+      "id": 3839806,
+      "titulo": "[2026] Microsoft Azure AZ-900 - Updated Practice Tests - EN",
+      "descricao": "Seis simulados com 330 questões explicadas para a certificação Azure Fundamentals (AZ-900).",
+      "instrutores": [
+        "Vitale IT"
+      ],
+      "nota": 4.69,
+      "avaliacoes": 826,
+      "alunos": 4568,
+      "progresso_percentual": 100,
+      "situacao": "concluido",
+      "horas_video": null,
+      "perguntas": 330,
+      "aulas": null,
+      "nivel": "Todos os níveis",
+      "idioma": "Inglês",
+      "tema": "Certificações de TI",
+      "data_inscricao": "2022-10-18",
+      "ultimo_acesso": "2022-10-30",
+      "atualizado_em": "2026-05-23",
+      "o_que_aprende": [
+        "Treinar no formato e na dificuldade do AZ-900",
+        "Revisar com questões atualizadas em 2026"
+      ],
+      "requisitos": [
+        "Inglês intermediário"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/atualizado-2021-microsoft-azure-az-900-simulados-mocks/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/3839806_9e39_4.jpg",
+      "capa": "capas/10-simulados-azure-az-900.jpg"
+    },
+    {
+      "ordem": 11,
+      "id": 2253706,
+      "titulo": "[RETIRED] AWS Certified Data Analytics Specialty - Hands On!",
+      "descricao": "Preparatório para a antiga certificação AWS Data Analytics (DAS-C01), com exercícios de Kinesis, EMR, DynamoDB e Redshift.",
+      "instrutores": [
+        "Frank Kane",
+        "Stephane Maarek",
+        "Sundog Education Team"
+      ],
+      "nota": 4.41,
+      "avaliacoes": 15509,
+      "alunos": 112315,
+      "progresso_percentual": 0,
+      "situacao": "nao_iniciado",
+      "horas_video": 16.5,
+      "perguntas": null,
+      "aulas": 194,
+      "nivel": "Intermediário",
+      "idioma": "Inglês",
+      "tema": "Certificações de TI",
+      "data_inscricao": "2022-10-24",
+      "ultimo_acesso": "2022-10-26",
+      "atualizado_em": null,
+      "o_que_aprende": [
+        "Mover grandes fluxos de dados com Kinesis",
+        "Armazenar big data com S3 e DynamoDB",
+        "Processar dados com Lambda, Glue e EMR",
+        "Aplicar machine learning com SageMaker"
+      ],
+      "requisitos": [
+        "Conta AWS, com custo de alguns dólares",
+        "Certificação de nível associate recomendada"
+      ],
+      "observacao": "Exame aposentado pela AWS em 9 de abril de 2024 e substituído pelo Data Engineer Associate. O curso não é mais atualizado.",
+      "url": "https://www.udemy.com/course/draft/2253706/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/2253706_e6ff_10.jpg",
+      "capa": "capas/11-aws-data-analytics-specialty.jpg"
+    },
+    {
+      "ordem": 12,
+      "id": 566284,
+      "titulo": "Do Básico ao Avançado - O Curso Completo de Microsoft Excel",
+      "descricao": "Excel completo, das fórmulas básicas a tabelas dinâmicas e macros, com a construção de uma ferramenta própria.",
+      "instrutores": [
+        "João Paulo de Lira"
+      ],
+      "nota": 4.74,
+      "avaliacoes": 115638,
+      "alunos": 280772,
+      "progresso_percentual": 100,
+      "situacao": "concluido",
+      "horas_video": 11.5,
+      "perguntas": null,
+      "aulas": 91,
+      "nivel": "Todos os níveis",
+      "idioma": "Português",
+      "tema": "Microsoft",
+      "data_inscricao": "2021-08-06",
+      "ultimo_acesso": "2022-10-10",
+      "atualizado_em": "2022-09-02",
+      "o_que_aprende": [
+        "Montar planilhas de controle e análise",
+        "Usar fórmulas, tabelas e gráficos dinâmicos",
+        "Aplicar Excel em casos complexos"
+      ],
+      "requisitos": [
+        "Excel instalado"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/curso-excel-completo/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/566284_7465_2.jpg",
+      "capa": "capas/12-excel-completo.jpg"
+    },
+    {
+      "ordem": 13,
+      "id": 2947090,
+      "titulo": "Certificação Amazon AWS Cloud Practitioner (CLF-C01)",
+      "descricao": "Preparatório em português para a certificação AWS Cloud Practitioner, com aulas práticas.",
+      "instrutores": [
+        "Andre Iacono"
+      ],
+      "nota": 4.8,
+      "avaliacoes": 7878,
+      "alunos": 27941,
+      "progresso_percentual": 22,
+      "situacao": "em_andamento",
+      "horas_video": 13,
+      "perguntas": null,
+      "aulas": 129,
+      "nivel": "Iniciante",
+      "idioma": "Português",
+      "tema": "Certificações de TI",
+      "data_inscricao": "2021-10-03",
+      "ultimo_acesso": "2022-04-27",
+      "atualizado_em": "2024-07-24",
+      "o_que_aprende": [
+        "Tópicos do exame Cloud Practitioner",
+        "S3, EC2, CloudWatch e segurança",
+        "Extra: CloudFormation para iniciantes",
+        "Extra: Python 3 para iniciantes"
+      ],
+      "requisitos": [
+        "Computador com internet",
+        "Não exige conhecimento de nuvem"
+      ],
+      "observacao": "O título cita o CLF-C01, versão já substituída pelo CLF-C02. Para fazer a prova, confira se o conteúdo cobre a versão nova.",
+      "url": "https://www.udemy.com/course/certificacao-aws-cloud-practitioner/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/2947090_42b6_4.jpg",
+      "capa": "capas/13-aws-cloud-practitioner.jpg"
+    },
+    {
+      "ordem": 14,
+      "id": 818104,
+      "titulo": "Macros VBA para Excel Completo - Construa 7+ Ferramentas",
+      "descricao": "Macros e VBA na prática, com automação de rotinas, eventos e formulários construindo ferramentas próprias.",
+      "instrutores": [
+        "João Paulo de Lira"
+      ],
+      "nota": 4.55,
+      "avaliacoes": 12933,
+      "alunos": 57487,
+      "progresso_percentual": 55,
+      "situacao": "em_andamento",
+      "horas_video": 10,
+      "perguntas": null,
+      "aulas": 83,
+      "nivel": "Todos os níveis",
+      "idioma": "Português",
+      "tema": "Microsoft",
+      "data_inscricao": "2021-07-02",
+      "ultimo_acesso": "2022-02-22",
+      "atualizado_em": "2021-03-02",
+      "o_que_aprende": [
+        "Automatizar tarefas repetitivas em planilhas",
+        "Criar rotinas, eventos e formulários",
+        "Construir ferramentas próprias em VBA"
+      ],
+      "requisitos": [
+        "Excel 2007 ou posterior",
+        "Noções bem básicas de Excel"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/macros-vba-para-excel-completo-construa-7-ferramentas/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/818104_dc24_7.jpg",
+      "capa": "capas/14-macros-vba-excel.jpg"
+    },
+    {
+      "ordem": 15,
+      "id": 692188,
+      "titulo": "Python Mega Course: Build 20 Real-World Apps and AI Agents",
+      "descricao": "Python do zero construindo 20 aplicações reais, incluindo APIs, automação, ciência de dados e agentes de IA.",
+      "instrutores": [
+        "Ardit Sulce"
+      ],
+      "nota": 4.48,
+      "avaliacoes": 74156,
+      "alunos": 377565,
+      "progresso_percentual": 0,
+      "situacao": "nao_iniciado",
+      "horas_video": 50.5,
+      "perguntas": null,
+      "aulas": 476,
+      "nivel": "Todos os níveis",
+      "idioma": "Inglês",
+      "tema": "Linguagens de programação",
+      "data_inscricao": "2021-09-15",
+      "ultimo_acesso": "2022-01-07",
+      "atualizado_em": "2026-12-07",
+      "o_que_aprende": [
+        "Construir 20 aplicações em Python",
+        "Automatizar tarefas com scripts",
+        "Criar apps web e interfaces desktop",
+        "Integrar Python com LangChain",
+        "Usar APIs e web scraping"
+      ],
+      "requisitos": [
+        "Computador com Windows, macOS ou Linux",
+        "Não exige experiência em programação"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/the-python-mega-course/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/692188_9da7_39.jpg",
+      "capa": "capas/15-python-mega-course.jpg"
+    },
+    {
+      "ordem": 16,
+      "id": 3593264,
+      "titulo": "IT Service Management: Gestão de serviços de TI (ITSM/GSTI)",
+      "descricao": "Gestão de serviços de TI na ótica da ITIL 4, com conceitos, recomendações práticas e comparação com a ITIL 3.",
+      "instrutores": [
+        "George de Almeida Menezes"
+      ],
+      "nota": 4.53,
+      "avaliacoes": 3301,
+      "alunos": 9018,
+      "progresso_percentual": 100,
+      "situacao": "concluido",
+      "horas_video": 6,
+      "perguntas": null,
+      "aulas": 44,
+      "nivel": "Todos os níveis",
+      "idioma": "Português",
+      "tema": "Certificações de TI",
+      "data_inscricao": "2021-09-14",
+      "ultimo_acesso": "2021-10-22",
+      "atualizado_em": "2021-02-11",
+      "o_que_aprende": [
+        "Entender os termos de gerenciamento de serviços",
+        "Conhecer o ciclo de vida dos serviços de TI",
+        "Atuar em uma central de serviços",
+        "Aplicar práticas de ganho rápido"
+      ],
+      "requisitos": [
+        "Voltado a estudantes e profissionais de TI ou áreas administrativas de TI"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/it-service-management-bootcamp-gestao-de-servicos-de-ti/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/3593264_d7a8_3.jpg",
+      "capa": "capas/16-it-service-management.jpg"
+    },
+    {
+      "ordem": 17,
+      "id": 4181824,
+      "titulo": "Banco de Dados SQL do Zero ao Avançado + Projetos Reais",
+      "descricao": "MySQL do básico ao avançado, em aulas práticas e com projetos.",
+      "instrutores": [
+        "Andre Iacono"
+      ],
+      "nota": 4.74,
+      "avaliacoes": 13879,
+      "alunos": 45775,
+      "progresso_percentual": 0,
+      "situacao": "nao_iniciado",
+      "horas_video": 8,
+      "perguntas": null,
+      "aulas": 113,
+      "nivel": "Todos os níveis",
+      "idioma": "Português",
+      "tema": "Sistemas operacionais e servidores",
+      "data_inscricao": "2021-09-13",
+      "ultimo_acesso": "2021-10-08",
+      "atualizado_em": "2026-12-07",
+      "o_que_aprende": [
+        "Consultar bancos de dados com SQL",
+        "Criar o próprio banco",
+        "Escrever consultas em várias tabelas",
+        "Modelar dados e gerar relatórios"
+      ],
+      "requisitos": [
+        "Um computador",
+        "Não exige experiência com SQL"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/curso-sql-do-zero-ao-avancado/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/4181824_b366_5.jpg",
+      "capa": "capas/17-banco-de-dados-sql.jpg"
+    },
+    {
+      "ordem": 18,
+      "id": 1286330,
+      "titulo": "Windows Server 2016",
+      "descricao": "Administração do Windows Server 2016: Active Directory, GPO, arquivos, backup, DHCP, servidor web e integração com Azure.",
+      "instrutores": [
+        "Denilson Bonatti"
+      ],
+      "nota": 4.58,
+      "avaliacoes": 3511,
+      "alunos": 9672,
+      "progresso_percentual": 17,
+      "situacao": "em_andamento",
+      "horas_video": 5,
+      "perguntas": null,
+      "aulas": 64,
+      "nivel": "Iniciante",
+      "idioma": "Português",
+      "tema": "Sistemas operacionais e servidores",
+      "data_inscricao": "2021-10-07",
+      "ultimo_acesso": "2021-10-08",
+      "atualizado_em": "2021-06-17",
+      "o_que_aprende": [
+        "Instalar nas versões gráfica, Core e Nano",
+        "Gerenciar usuários com Active Directory e Azure",
+        "Configurar servidor de arquivos e servidor web",
+        "Fazer backup local e na nuvem"
+      ],
+      "requisitos": [
+        "Conhecimentos básicos de rede"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/windows-server-2016-l/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/1286330_6d85_2.jpg",
+      "capa": "capas/18-windows-server-2016.jpg"
+    },
+    {
+      "ordem": 19,
+      "id": 1203374,
+      "titulo": "Cisco CCNA 200-301 – The Complete Guide to Getting Certified",
+      "descricao": "Preparatório completo para o Cisco CCNA 200-301, com vídeos, laboratórios, notas de estudo e flashcards.",
+      "instrutores": [
+        "Neil Anderson"
+      ],
+      "nota": 4.76,
+      "avaliacoes": 92705,
+      "alunos": 346295,
+      "progresso_percentual": 14,
+      "situacao": "em_andamento",
+      "horas_video": 43,
+      "perguntas": null,
+      "aulas": 334,
+      "nivel": "Iniciante",
+      "idioma": "Inglês",
+      "tema": "Certificações de TI",
+      "data_inscricao": "2021-05-14",
+      "ultimo_acesso": "2021-10-01",
+      "atualizado_em": "2026-12-18",
+      "o_que_aprende": [
+        "Conteúdo do exame CCNA 200-301 v1.1",
+        "Configurar e diagnosticar redes Cisco em laboratório",
+        "Entender roteamento e switching em ambientes reais"
+      ],
+      "requisitos": [
+        "Saber usar computador e internet",
+        "Não exige experiência em redes"
+      ],
+      "observacao": "O exame CCNA v2.0 chega em fevereiro de 2027. Segundo o curso, a atualização está incluída sem custo.",
+      "url": "https://www.udemy.com/course/ccna-complete/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/1203374_6d6f_3.jpg",
+      "capa": "capas/19-cisco-ccna-200-301.jpg"
+    },
+    {
+      "ordem": 20,
+      "id": 2597160,
+      "titulo": "Practice Exams | AWS Certified Solutions Architect Associate",
+      "descricao": "Simulados com 390 questões explicadas para a certificação AWS Solutions Architect Associate (SAA-C03).",
+      "instrutores": [
+        "Stephane Maarek",
+        "Abhishek Singh"
+      ],
+      "nota": 4.54,
+      "avaliacoes": 22390,
+      "alunos": 294396,
+      "progresso_percentual": 0,
+      "situacao": "nao_iniciado",
+      "horas_video": null,
+      "perguntas": 390,
+      "aulas": null,
+      "nivel": "Iniciante",
+      "idioma": "Inglês",
+      "tema": "Certificações de TI",
+      "data_inscricao": "2022-10-31",
+      "ultimo_acesso": null,
+      "atualizado_em": "2026-12-15",
+      "o_que_aprende": [
+        "Treinar para o exame SAA-C03",
+        "Revisar conceitos pelas explicações detalhadas"
+      ],
+      "requisitos": [
+        "Recomendado: o curso Ultimate AWS Solutions Architect Associate, que você também tem"
+      ],
+      "observacao": null,
+      "url": "https://www.udemy.com/course/practice-exams-aws-certified-solutions-architect-associate/learn/",
+      "imagem": "https://img-c.udemycdn.com/course/480x270/2597160_2ac8_6.jpg",
+      "capa": "capas/20-simulados-aws-solutions-architect.jpg"
+    }
+  ]
+}

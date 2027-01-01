@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio de Cursos Udemy</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container">
+      <h1 class="logo">Meu Portfólio</h1>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <img class="avatar" src="img/foto.svg" alt="Foto de perfil">
+        <h2>Seu Nome</h2>
+        <p class="cargo">Seu cargo ou área de atuação</p>
+        <p>Uma seleção dos cursos em que mais avancei e das habilidades que desenvolvi ao longo da jornada.</p>
+
+        <ul class="numeros">
+          <li><strong>8</strong> cursos</li>
+          <li><strong>4</strong> concluídos</li>
+          <li><strong>4</strong> em andamento</li>
+          <li><strong>50,5h</strong> de vídeo</li>
+        </ul>
+
+        <a href="#cursos" class="botao">Ver cursos</a>
+      </div>
+    </section>
+
+    <section id="sobre" class="secao">
+      <div class="container">
+        <h2>Sobre</h2>
+        <p>Escreva aqui uma breve apresentação sobre você, seus objetivos de aprendizado e áreas de interesse.</p>
+      </div>
+    </section>
+
+    <section id="habilidades" class="secao secao-alt">
+      <div class="container">
+        <h2>Habilidades</h2>
+        <ul class="chips">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>Figma</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="cursos" class="secao">
+      <div class="container">
+        <h2>Meus cursos</h2>
+
+        <div class="filtros">
+          <button class="filtro ativo" data-filtro="todos">Todos</button>
+          <button class="filtro" data-filtro="dados">Dados</button>
+          <button class="filtro" data-filtro="nuvem">Nuvem AWS e Azure</button>
+          <button class="filtro" data-filtro="office">Office</button>
+          <button class="filtro" data-filtro="ti">Redes e TI</button>
+        </div>
+
+        <div class="grade">
+          <article class="card" data-categoria="dados">
+            <img class="miniatura" src="capas/08-power-bi-completo.jpg" alt="Capa do curso Power BI Completo - Do Básico ao Avançado">
+            <div class="card-corpo">
+              <h3>Power BI Completo - Do Básico ao Avançado</h3>
+              <p class="instrutor">João Paulo de Lira</p>
+              <p class="meta">★ 4,7 · 10h</p>
+              <a href="https://www.udemy.com/course/power-bi-completo-do-basico-ao-avancado/" class="link" target="_blank" rel="noopener">Ver curso na Udemy</a>
+              <div class="situacao">
+                <span class="selo concluido">Concluído</span>
+                <span>100%</span>
+              </div>
+              <div class="barra"><span style="width: 100%"></span></div>
+            </div>
+          </article>
+
+          <article class="card" data-categoria="nuvem">
+            <img class="miniatura" src="capas/10-simulados-azure-az-900.jpg" alt="Capa do curso [2026] Microsoft Azure AZ-900 - Updated Practice Tests - EN">
+            <div class="card-corpo">
+              <h3>[2026] Microsoft Azure AZ-900 - Updated Practice Tests - EN</h3>
+              <p class="instrutor">Vitale IT</p>
+              <p class="meta">★ 4,7 · 330 questões</p>
+              <a href="https://www.udemy.com/course/atualizado-2021-microsoft-azure-az-900-simulados-mocks/" class="link" target="_blank" rel="noopener">Ver curso na Udemy</a>
+              <div class="situacao">
+                <span class="selo concluido">Concluído</span>
+                <span>100%</span>
+              </div>
+              <div class="barra"><span style="width: 100%"></span></div>
+            </div>
+          </article>
+
+          <article class="card" data-categoria="office">
+            <img class="miniatura" src="capas/12-excel-completo.jpg" alt="Capa do curso Do Básico ao Avançado - O Curso Completo de Microsoft Excel">
+            <div class="card-corpo">
+              <h3>Do Básico ao Avançado - O Curso Completo de Microsoft Excel</h3>
+              <p class="instrutor">João Paulo de Lira</p>
+              <p class="meta">★ 4,7 · 11,5h</p>
+              <a href="https://www.udemy.com/course/curso-excel-completo/" class="link" target="_blank" rel="noopener">Ver curso na Udemy</a>
+              <div class="situacao">
+                <span class="selo concluido">Concluído</span>
+                <span>100%</span>
+              </div>
+              <div class="barra"><span style="width: 100%"></span></div>
+            </div>
+          </article>
+
+          <article class="card" data-categoria="ti">
+            <img class="miniatura" src="capas/16-it-service-management.jpg" alt="Capa do curso IT Service Management: Gestão de serviços de TI (ITSM/GSTI)">
+            <div class="card-corpo">
+              <h3>IT Service Management: Gestão de serviços de TI (ITSM/GSTI)</h3>
+              <p class="instrutor">George de Almeida Menezes</p>
+              <p class="meta">★ 4,5 · 6h</p>
+              <a href="https://www.udemy.com/course/it-service-management-bootcamp-gestao-de-servicos-de-ti/" class="link" target="_blank" rel="noopener">Ver curso na Udemy</a>
+              <div class="situacao">
+                <span class="selo concluido">Concluído</span>
+                <span>100%</span>
+              </div>
+              <div class="barra"><span style="width: 100%"></span></div>
+            </div>
+          </article>
+
+          <article class="card" data-categoria="nuvem">
+            <img class="miniatura" src="capas/07-simulados-aws-cloud-practitioner.jpg" alt="Capa do curso 6 Practice Exams | AWS Certified Cloud Practitioner CLF-C02">
+            <div class="card-corpo">
+              <h3>6 Practice Exams | AWS Certified Cloud Practitioner CLF-C02</h3>
+              <p class="instrutor">Stephane Maarek, Abhishek Singh</p>
+              <p class="meta">★ 4,5 · 390 questões</p>
+              <a href="https://www.udemy.com/course/practice-exams-aws-certified-cloud-practitioner/" class="link" target="_blank" rel="noopener">Ver curso na Udemy</a>
+              <div class="situacao">
+                <span class="selo andamento">Em andamento</span>
+                <span>83%</span>
+              </div>
+              <div class="barra"><span style="width: 83%"></span></div>
+            </div>
+          </article>
+
+          <article class="card" data-categoria="office">
+            <img class="miniatura" src="capas/14-macros-vba-excel.jpg" alt="Capa do curso Macros VBA para Excel Completo - Construa 7+ Ferramentas">
+            <div class="card-corpo">
+              <h3>Macros VBA para Excel Completo - Construa 7+ Ferramentas</h3>
+              <p class="instrutor">João Paulo de Lira</p>
+              <p class="meta">★ 4,5 · 10h</p>
+              <a href="https://www.udemy.com/course/macros-vba-para-excel-completo-construa-7-ferramentas/" class="link" target="_blank" rel="noopener">Ver curso na Udemy</a>
+              <div class="situacao">
+                <span class="selo andamento">Em andamento</span>
+                <span>55%</span>
+              </div>
+              <div class="barra"><span style="width: 55%"></span></div>
+            </div>
+          </article>
+
+          <article class="card" data-categoria="nuvem">
+            <img class="miniatura" src="capas/13-aws-cloud-practitioner.jpg" alt="Capa do curso Certificação Amazon AWS Cloud Practitioner (CLF-C01)">
+            <div class="card-corpo">
+              <h3>Certificação Amazon AWS Cloud Practitioner (CLF-C01)</h3>
+              <p class="instrutor">Andre Iacono</p>
+              <p class="meta">★ 4,8 · 13h</p>
+              <a href="https://www.udemy.com/course/certificacao-aws-cloud-practitioner/" class="link" target="_blank" rel="noopener">Ver curso na Udemy</a>
+              <div class="situacao">
+                <span class="selo andamento">Em andamento</span>
+                <span>22%</span>
+              </div>
+              <div class="barra"><span style="width: 22%"></span></div>
+            </div>
+          </article>
+
+          <article class="card" data-categoria="dados">
+            <img class="miniatura" src="capas/09-simulados-azure-dp-900.jpg" alt="Capa do curso DP 900 Azure Data Fundamentals 6 practice tests [2023]">
+            <div class="card-corpo">
+              <h3>DP 900 Azure Data Fundamentals 6 practice tests [2023]</h3>
+              <p class="instrutor">Sentlio Academy</p>
+              <p class="meta">★ 4,4 · 270 questões</p>
+              
+              <div class="situacao">
+                <span class="selo andamento">Em andamento</span>
+                <span>17%</span>
+              </div>
+              <div class="barra"><span style="width: 17%"></span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="secao secao-alt">
+      <div class="container">
+        <h2>Contato</h2>
+        <p>E-mail: <a href="mailto:matheuz.lcc@gmail.com">matheuz.lcc@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>&copy; 2026 · Portfólio de Cursos Udemy</p>
+    </div>
+  </footer>
+
+</body>
+</html>
